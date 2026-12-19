@@ -1,4 +1,5 @@
 ### EX7 Implementation of Link Analysis using HITS Algorithm
+### DATE: 
 ### AIM: To implement Link Analysis using HITS Algorithm in Python.
 ### Description:
 <div align = "justify">
@@ -58,7 +59,7 @@ def hits_algorithm(adjacency_matrix, max_iterations=100, tol=1.0e-6):
         # Hub update this
         new_hub_scores = adjacency_matrix @ new_authority_scores
 
-        # Normalize hub scores this
+        # Normalize hub scores this 
         new_hub_scores = (
             new_hub_scores /
             np.linalg.norm(new_hub_scores)
